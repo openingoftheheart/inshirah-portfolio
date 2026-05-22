@@ -1,0 +1,58 @@
+/* Reset & base */
+html{font-size: 16px;}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Variables */
+:root {
+  --blue: #B8D8F8;
+  --pink: #F8B8D0;
+  --text: #2D2D2D;
+  --bg: #FAFAFA;
+
+  --font-display: 'Cinzel Decorative', serif;
+  --font-body: 'Cormorant Garamond', serif;
+
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-bold: 700;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-weight: var(--weight-medium);
+}
+
+/* Nav */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem 3rem;
+}
+
+.logo {
+    font-family: var(--font-display);
+    font-weight: var(--weight-bold);
+    color: var(--pink)
+}
+nav ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text);
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+}
+
